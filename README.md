@@ -1,3 +1,5 @@
+* upstream: https://github.com/Work-Fisher/AIFISHER
+
 <p align="center">
   <img src="docs/assets/hero.svg" width="100%" alt="AIFISHER 画布 · 2.0 起源 — 让灵感连成作品" />
 </p>
